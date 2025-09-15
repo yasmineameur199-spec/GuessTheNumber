@@ -1,0 +1,17 @@
+{
+  "name": "devines-le-chiffre",
+  "version": "1.0.0",
+  "description": "Un petit jeu du juste prix en JavaScript",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
